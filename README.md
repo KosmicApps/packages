@@ -25,6 +25,6 @@ packages should also add this repository when they're installed: copy `packaging
 
 ## The signing key
 
-The public key is `kosmicapps.asc`, fingerprint `1BFD A262 1E66 268C C40B 5897 99E9 2300 A7CC 54AC`.
+The public key is `kosmicapps.asc`, fingerprint `EF99 9463 904C E983 5979 A1B7 9128 CFF7 7CD6 A9E2`.
 The private key and its passphrase are the secrets `PACKAGE_SIGNING_KEY` and
 `PACKAGE_SIGNING_PASSPHRASE` in the `release` environment.
