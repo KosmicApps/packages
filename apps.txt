@@ -1,0 +1,3 @@
+# The apps in the repository, one per line: package name, then GitHub repository.
+kosmicmail KosmicApps/KosmicMail
+kosmic-workspace KosmicApps/KosmicWorkspace
